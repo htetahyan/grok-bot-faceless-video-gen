@@ -2,6 +2,16 @@
 
 A collection of agent skills for making faceless YouTube videos and Shorts with free, local tools (Python/Pillow rendering, FFmpeg, free TTS). Each skill is a self-contained `SKILL.md` an AI agent can follow end to end: idea, script, storyboard, render, audio mix, captions, and a draft for human review (never auto-publish).
 
+## Demo
+
+**What If You Got 1 Million Subscribers Overnight?**
+
+A vertical Short generated with this repo's free/local stickman workflow (Node canvas + FFmpeg and TTS).
+
+[![Demo preview: What If You Got 1 Million Subscribers Overnight?](assets/demo/what-if-1-million-subscribers.gif)](assets/demo/what-if-1-million-subscribers.mp4)
+
+[Watch the full demo (MP4)](assets/demo/what-if-1-million-subscribers.mp4)
+
 ## Skills
 
 | Skill | What it makes |
