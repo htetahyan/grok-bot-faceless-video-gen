@@ -18,6 +18,7 @@ A vertical Short generated with this repo's free/local stickman workflow (Node c
 |---|---|
 | [`stickman-what-if-video`](skills/stickman-what-if-video/SKILL.md) | Colorful hand-drawn stickman "What If" videos, long-form 16:9 or vertical Shorts |
 | [`clean-narrative-animation-style`](skills/clean-narrative-animation-style/SKILL.md) | Clean Narrative Animation Style, for any animation type (stickman, 2D, illustrated), with calm narration and sparse music cues |
+| [`burmese-kids-fairy-tale-cartoon`](skills/burmese-kids-fairy-tale-cartoon/SKILL.md) | Made for Kids Burmese classic fairy-tale / fable 2D cartoons: native Burmese script, Gemini narrator + character voices, code-drawn characters with both arms and hands, full YouTube film plus optional Facebook parts. Helper: [`GEMINI-SCRIPT-PROMPT.md`](skills/burmese-kids-fairy-tale-cartoon/GEMINI-SCRIPT-PROMPT.md) |
 
 More skills will be added under `skills/<skill-name>/SKILL.md`.
 
