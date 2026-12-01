@@ -1,5 +1,5 @@
 ---
-name: Burmese kids fairy-tale cartoon
+name: burmese-kids-fairy-tale-cartoon
 description: >-
   Use when making a Made for Kids Burmese classic fairy-tale or fable cartoon
   (full YouTube film plus optional Facebook parts) with higher-effort 2D
@@ -11,6 +11,8 @@ description: >-
 Makes one complete classic fairy tale or fable in Burmese as a DRAFT. Never publish or upload without the owner's explicit approval. Never spend money without asking. Prefer free and local tools.
 
 This is not stickman and not a What If explainer. It is a higher-effort 2D storybook cartoon for children about 3 to 8.
+
+Read [shared setup and profile rules](../../docs/SETUP.md) first. This children's format intentionally uses a continuous gentle music bed and overrides the generic calm style's sparse-cue rule.
 
 ## What this kind of video is for
 - Well-known classic tales and fables that parents already search for, told closely to the familiar plot, with a clear, simple moral. Animal fables and clear moral contrasts (lazy vs hardworking, kind vs greedy, brave vs sneaky) travel well.
@@ -54,7 +56,7 @@ A reusable Gemini script prompt for this format is in `GEMINI-SCRIPT-PROMPT.md` 
 - Any invented on-screen wording (subtitle, thumbnail badge) is marked needs-approval. Show the Burmese script, captions, and invented text to the owner before recording.
 
 ## 3. Voice
-- Gemini TTS (for example gemini-2.5-flash-preview-tts). Request must include `contents[].role="user"`. Never print, echo, log, or commit the API key; read it from a chmod 600 file at runtime.
+- Gemini TTS is an online dependency. Select a currently supported model with `GEMINI_TTS_MODEL` and verify model access, Burmese support, pricing and quota before recording; do not assume free access. Request must include `contents[].role="user"`. Read `GEMINI_API_KEY` from the environment; never print, echo, log or commit it.
 - One take per line, style direction per line, speed 1.0x.
 - PCM s16le 24kHz to WAV, trim silence, measure duration. Characters per second: normal about 12 to 15 for Burmese. Re-take outside about 10 to 16, up to a few times, and still flag anything off. Nobody has listened until the owner does; say so.
 - Lay a timeline JSON: lines end to end, gaps about 0.35s within a scene and 0.8s between scenes. Visuals sync to the voice.
@@ -62,7 +64,7 @@ A reusable Gemini script prompt for this format is in `GEMINI-SCRIPT-PROMPT.md` 
 ## 4. Animation (code-drawn 2D, not stickman)
 - Canvas 1620x1080 (3:2), 30 fps. Pure functions of time `t`. Same `t` always gives the same picture.
 - Flat 2D storybook: thick ink outlines, soft cel shading, warm bright palette, big expressive eyes, blinks, lip-sync from the voice envelope. Real clothes, hair, hands. Prefer daylight or warm light unless the story needs night.
-- Character rig is fixed, hand-written library code. Do not let a coding agent invent free-form drawing code for characters. Scene files should be shot data (positions, actions, camera, poses) that call the rig.
+- Use one fixed, reusable character-rig library. This repository does not yet bundle a Burmese cartoon rig. On a fresh setup, implement or obtain the rig first, then review stills and a short movement test before rendering a full story. A coding agent may implement the shared rig; do not generate separate character-drawing code for each scene. Scene files should be shot data (positions, actions, camera, poses) that call the rig.
 - Every character always has TWO arms with visible hands, including from the side and during walks, climbs, and holds. Jointed shoulder, elbow, wrist. Hand poses: open, fist, grip, point, cup, wave, pinch. Two-bone IK when a hand must reach a prop.
 - Walk and run: opposite arm and leg swing, body bob, feet planted during contact (no sliding). Climb hand over hand. Idle breathing and sway. Head nod on speech. Ease pose blends (easeInOutCubic, at least about 0.25s).
 - Layered parallax backgrounds. Myanmar text is not drawn inside the SVG art. Captions and titles are overlaid (Padauk for burned-in captions, a colour per speaker, at most two lines, dark rounded box).

@@ -1,5 +1,5 @@
 ---
-name: Clean Narrative Animation Style
+name: clean-narrative-animation-style
 description: >-
   Use when making any animated explainer or 'What If' video (stickman, flat 2D,
   simple illustrated, paper cutout, etc.), Short or long-form, in a clean
@@ -9,6 +9,8 @@ description: >-
 # Clean Narrative Animation Style (any animation type)
 
 A style and production workflow for animated explainer videos in any visual style: stickman, flat 2D, simple illustrated, paper cutout, minimal motion graphics. Output is always a DRAFT. Never publish or upload without the owner's explicit approval, never spend money without asking, and prefer free and local tools.
+
+Read [shared setup and profile rules](../../docs/SETUP.md) first. This is the default calm style; a selected production skill's format and audience requirements take precedence.
 
 ## Core idea
 Clean, narrative-driven production. Retention comes from clear storytelling and steady progression, not flashy effects.
@@ -38,7 +40,7 @@ Clean, narrative-driven production. Retention comes from clear storytelling and 
 
 ## 4. Voice
 - Voice is always primary. Clear, calm, straightforward explanatory narration at a steady pace that matches the visuals.
-- Use a free voice with no tight limits. The default is edge-tts `en-US-AndrewNeural`; the local fallback is Kokoro-82M. Keep the same voice across a series and note it in NOTES.md.
+- Default to local Kokoro-82M (`am_michael`). Optional online alternatives include edge-tts `en-US-AndrewNeural`; check current availability, terms and limits. Online TTS requires a network connection and is not a local service. Keep the same voice across a series and note it in NOTES.md.
 - Use normal speed (1.0x). Don't speed up the final video. Leave natural pauses between sentences.
 - Shorts: small, clean captions in the safe area. Long-form: `.srt` and `.vtt` sidecars, with no captions burned in unless asked.
 

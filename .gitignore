@@ -1,0 +1,8 @@
+output/
+.venv/
+node_modules/
+__pycache__/
+.env
+.env.*
+!.env.example
+*.key
